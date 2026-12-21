@@ -1,0 +1,755 @@
+<!DOCTYPE html>
+<html lang="en" data-sky="morning">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weerakorn Leartsirisorn — Full-Stack &amp; AI Developer Portfolio</title>
+  <meta name="description" content="Personal portfolio of Weerakorn Leartsirisorn (Kankan) — Full-stack web developer and AI hackathon builder from Bangkok crafting React, TypeScript, and FastAPI products." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Space+Mono:wght@400;700&family=VT323&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Sticky Pixel Navigation -->
+  <header class="site-nav">
+    <div class="site-nav__inner">
+      <a class="brand" href="#hero" aria-label="Weerakorn Leartsirisorn home">
+        <!-- Crisp 16x16 Pixel Daisy Emblem SVG -->
+        <svg class="pixel-svg" width="28" height="28" viewBox="0 0 16 16" aria-hidden="true">
+          <rect x="6" y="1" width="4" height="2" fill="#0F2F1D"/>
+          <rect x="7" y="2" width="2" height="3" fill="#FFFFFF"/>
+          <rect x="6" y="13" width="4" height="2" fill="#0F2F1D"/>
+          <rect x="7" y="11" width="2" height="3" fill="#FFFFFF"/>
+          <rect x="1" y="6" width="2" height="4" fill="#0F2F1D"/>
+          <rect x="2" y="7" width="3" height="2" fill="#FFFFFF"/>
+          <rect x="13" y="6" width="2" height="4" fill="#0F2F1D"/>
+          <rect x="11" y="7" width="3" height="2" fill="#FFFFFF"/>
+          <rect x="3" y="3" width="3" height="3" fill="#0F2F1D"/>
+          <rect x="4" y="4" width="2" height="2" fill="#E6F4EA"/>
+          <rect x="10" y="3" width="3" height="3" fill="#0F2F1D"/>
+          <rect x="10" y="4" width="2" height="2" fill="#FFFFFF"/>
+          <rect x="3" y="10" width="3" height="3" fill="#0F2F1D"/>
+          <rect x="4" y="10" width="2" height="2" fill="#E6F4EA"/>
+          <rect x="10" y="10" width="3" height="3" fill="#0F2F1D"/>
+          <rect x="10" y="10" width="2" height="2" fill="#E6F4EA"/>
+          <rect x="5" y="5" width="6" height="6" fill="#92400E"/>
+          <rect x="6" y="6" width="4" height="4" fill="#FACC15"/>
+          <rect x="6" y="6" width="2" height="1" fill="#FEF9C3"/>
+          <rect x="8" y="8" width="2" height="2" fill="#D97706"/>
+        </svg>
+        <span class="brand__name">WEERAKORN</span>
+      </a>
+
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <a
+        class="pixel-btn pixel-btn--primary nav-cta"
+        href="Weerakorn_Leartsirisorn_Resume.pdf"
+        target="_blank"
+        rel="noopener noreferrer"
+      >Resume PDF</a>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Section 1: Full-Bleed Pixel Art Wind Daisy Hero -->
+    <section id="hero" class="hero" aria-labelledby="hero-heading">
+      <canvas
+        id="meadow-canvas"
+        class="meadow-canvas"
+        aria-label="Animated 16-bit pixel-art daisy flower field swaying in the wind"
+      ></canvas>
+
+      <div class="hero__content-wrap">
+        <div class="hero-card">
+          <div class="hero-badge">
+            <svg class="pixel-svg" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true">
+              <rect x="6" y="1" width="4" height="2" fill="#0F2F1D"/>
+              <rect x="4" y="3" width="8" height="4" fill="#0F2F1D"/>
+              <rect x="6" y="4" width="4" height="2" fill="#FACC15"/>
+              <rect x="5" y="7" width="6" height="3" fill="#0F2F1D"/>
+              <rect x="6" y="10" width="4" height="2" fill="#0F2F1D"/>
+              <rect x="7" y="12" width="2" height="3" fill="#0F2F1D"/>
+            </svg>
+            <span>BANGKOK, TH &middot; FULL-STACK &amp; AI BUILDER</span>
+          </div>
+
+          <h1 id="hero-heading" class="hero__title">WEERAKORN LEARTSIRISORN</h1>
+
+          <p class="hero__subtitle">
+            Hi, I&rsquo;m <strong>Kankan</strong>. I build full-stack web apps and LLM-powered tools
+            with React, TypeScript, and FastAPI&mdash;from #1 hackathon AI miners to production
+            POS systems at Chulalongkorn University.
+          </p>
+
+          <div class="hero__actions">
+            <a class="pixel-btn pixel-btn--primary" href="#projects">
+              <svg class="pixel-svg" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true">
+                <rect x="2" y="3" width="12" height="10" fill="#FFFFFF"/>
+                <rect x="3" y="4" width="10" height="8" fill="#166534"/>
+                <rect x="5" y="6" width="2" height="2" fill="#FACC15"/>
+                <rect x="8" y="6" width="3" height="2" fill="#FFFFFF"/>
+                <rect x="5" y="9" width="6" height="1" fill="#FFFFFF"/>
+              </svg>
+              <span>View Projects</span>
+            </a>
+
+            <a
+              class="pixel-btn pixel-btn--secondary"
+              href="https://github.com/Weerakorn-Leartsirisorn"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <svg class="pixel-svg" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true">
+                <rect x="4" y="2" width="8" height="2" fill="#0F2F1D"/>
+                <rect x="2" y="4" width="12" height="6" fill="#0F2F1D"/>
+                <rect x="4" y="10" width="8" height="2" fill="#0F2F1D"/>
+                <rect x="5" y="5" width="2" height="2" fill="#FFFFFF"/>
+                <rect x="9" y="5" width="2" height="2" fill="#FFFFFF"/>
+                <rect x="6" y="12" width="4" height="2" fill="#0F2F1D"/>
+              </svg>
+              <span>GitHub</span>
+            </a>
+
+            <button id="plant-daisy-btn" type="button" class="pixel-btn pixel-btn--gold">
+              <svg class="pixel-svg" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true">
+                <rect x="7" y="7" width="2" height="8" fill="#0F2F1D"/>
+                <rect x="4" y="9" width="3" height="2" fill="#166534"/>
+                <rect x="9" y="8" width="3" height="2" fill="#166534"/>
+                <rect x="6" y="2" width="4" height="5" fill="#FFFFFF"/>
+                <rect x="4" y="4" width="8" height="2" fill="#FFFFFF"/>
+                <rect x="7" y="4" width="2" height="2" fill="#D97706"/>
+              </svg>
+              <span>Plant a Daisy</span>
+            </button>
+          </div>
+
+          <p class="hero__hint">Move your cursor to stir the breeze, or click the hills to sprout daisies.</p>
+        </div>
+      </div>
+
+      <!-- Interactive Pixel Wind & Sky HUD -->
+      <div class="meadow-hud" role="region" aria-label="Meadow wind and sky controls">
+        <div class="hud-group" role="group" aria-label="Wind strength">
+          <span class="hud-label">WIND:</span>
+          <button type="button" class="hud-pill" data-wind-btn="calm" aria-pressed="false">Calm</button>
+          <button type="button" class="hud-pill is-active" data-wind-btn="breeze" aria-pressed="true">Breeze</button>
+          <button type="button" class="hud-pill" data-wind-btn="gusty" aria-pressed="false">Gusty</button>
+        </div>
+
+        <div class="hud-group" role="group" aria-label="Time of day sky theme">
+          <span class="hud-label">SKY:</span>
+          <button type="button" class="hud-pill is-active" data-theme-btn="morning" aria-pressed="true">Morning</button>
+          <button type="button" class="hud-pill" data-theme-btn="golden" aria-pressed="false">Golden</button>
+          <button type="button" class="hud-pill" data-theme-btn="dusk" aria-pressed="false">Dusk</button>
+        </div>
+
+        <div class="hud-group">
+          <button id="toggle-motion-btn" type="button" class="hud-pill" aria-pressed="false">
+            <svg class="pixel-svg icon-pause" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true">
+              <rect x="2" y="2" width="3" height="8" fill="currentColor"/>
+              <rect x="7" y="2" width="3" height="8" fill="currentColor"/>
+            </svg>
+            <svg class="pixel-svg icon-play" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true" hidden>
+              <rect x="3" y="2" width="2" height="8" fill="currentColor"/>
+              <rect x="5" y="3" width="2" height="6" fill="currentColor"/>
+              <rect x="7" y="4" width="2" height="4" fill="currentColor"/>
+              <rect x="9" y="5" width="1" height="2" fill="currentColor"/>
+            </svg>
+            <span class="btn-label">Pause Wind</span>
+          </button>
+
+          <div class="hud-status" aria-live="polite">
+            <span id="wind-readout">Spring Breeze</span>
+            <span class="hud-counter">
+              Planted: <strong id="planted-count">0</strong>
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Career & Hackathon Highlights Strip -->
+    <section class="value-strip" aria-label="Key achievements">
+      <div class="container value-strip__grid">
+        <div class="value-item">
+          <div class="value-item__icon" aria-hidden="true">
+            <svg class="pixel-svg" width="20" height="20" viewBox="0 0 16 16">
+              <rect x="4" y="2" width="8" height="6" fill="#FACC15"/>
+              <rect x="2" y="3" width="2" height="3" fill="#FACC15"/>
+              <rect x="12" y="3" width="2" height="3" fill="#FACC15"/>
+              <rect x="6" y="8" width="4" height="3" fill="#FFFFFF"/>
+              <rect x="4" y="11" width="8" height="3" fill="#FACC15"/>
+            </svg>
+          </div>
+          <div>
+            <h2 class="value-item__title">#1 TELEGRAPH MINER</h2>
+            <p class="value-item__desc">Top rank across 3 AI tracks (2,000+ devs)</p>
+          </div>
+        </div>
+
+        <div class="value-item">
+          <div class="value-item__icon" aria-hidden="true">
+            <svg class="pixel-svg" width="20" height="20" viewBox="0 0 16 16">
+              <rect x="2" y="3" width="12" height="9" fill="#FFFFFF"/>
+              <rect x="3" y="4" width="10" height="6" fill="#166534"/>
+              <rect x="5" y="6" width="6" height="2" fill="#FACC15"/>
+              <rect x="5" y="13" width="6" height="2" fill="#FFFFFF"/>
+            </svg>
+          </div>
+          <div>
+            <h2 class="value-item__title">~THB 1M POS SALES</h2>
+            <p class="value-item__desc">Solo-built POS &amp; ERP for ~100 CBA staff</p>
+          </div>
+        </div>
+
+        <div class="value-item">
+          <div class="value-item__icon" aria-hidden="true">
+            <svg class="pixel-svg" width="20" height="20" viewBox="0 0 16 16">
+              <rect x="7" y="1" width="2" height="3" fill="#FACC15"/>
+              <rect x="5" y="4" width="6" height="3" fill="#FACC15"/>
+              <rect x="2" y="7" width="12" height="3" fill="#FFFFFF"/>
+              <rect x="5" y="10" width="6" height="2" fill="#4ADE80"/>
+              <rect x="4" y="12" width="3" height="3" fill="#4ADE80"/>
+              <rect x="9" y="12" width="3" height="3" fill="#4ADE80"/>
+            </svg>
+          </div>
+          <div>
+            <h2 class="value-item__title">3RD PLACE &middot; SAS x CBS</h2>
+            <p class="value-item__desc">1M-donor model &middot; 3.38 GPA at Chula</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Featured Projects -->
+    <section id="projects" class="section" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">SELECTED WORK &amp; HACKATHONS</span>
+          <h2 id="projects-heading" class="section-title">THINGS I&rsquo;VE BUILT &amp; SHIPPED</h2>
+          <p class="section-lead">
+            Full-stack cloud products, verifiable LLM services, privacy-first browser tools, and
+            machine learning models&mdash;tested, containerized, and deployed to real users.
+          </p>
+
+          <div class="filter-bar" role="group" aria-label="Filter projects by category">
+            <button type="button" class="hud-pill is-active" data-filter="all" aria-pressed="true">All (7)</button>
+            <button type="button" class="hud-pill" data-filter="ai" aria-pressed="false">AI &amp; ML</button>
+            <button type="button" class="hud-pill" data-filter="fullstack" aria-pressed="false">Full-Stack</button>
+            <button type="button" class="hud-pill" data-filter="creative" aria-pressed="false">Creative &amp; iOS</button>
+          </div>
+        </div>
+
+        <div class="project-grid">
+          <!-- Project 1: Lecture Lens -->
+          <article class="pixel-box project-card" data-tags="ai fullstack">
+            <div class="feature-card__head">
+              <div class="feature-card__badge" aria-hidden="true">
+                <svg class="pixel-svg" width="24" height="24" viewBox="0 0 16 16">
+                  <rect x="2" y="2" width="8" height="11" fill="#0F2F1D"/>
+                  <rect x="3" y="3" width="6" height="9" fill="#FFFFFF"/>
+                  <rect x="4" y="5" width="4" height="1" fill="#166534"/>
+                  <rect x="4" y="7" width="4" height="1" fill="#166534"/>
+                  <rect x="8" y="8" width="5" height="5" fill="#FACC15"/>
+                  <rect x="9" y="9" width="3" height="3" fill="#FFFFFF"/>
+                  <rect x="13" y="13" width="2" height="2" fill="#0F2F1D"/>
+                </svg>
+              </div>
+              <span class="feature-card__tag feature-card__tag--gold">META AI HACKATHON</span>
+            </div>
+            <h3 class="project-card__title">LECTURE LENS</h3>
+            <p class="project-card__body">
+              Full-stack cloud app turning Thai&ndash;English lecture PDFs into source-verified
+              bilingual summaries, quizzes, and flashcards. Engineered with parallel chunked PDF
+              ingestion on Muse Spark, Google OAuth 2.0, atomic SQL rate limits, and 31 API tests
+              gating every Fly.io deploy.
+            </p>
+            <ul class="chip-list" aria-label="Technologies used">
+              <li>React</li>
+              <li>TypeScript</li>
+              <li>FastAPI</li>
+              <li>Pydantic</li>
+              <li>Docker</li>
+              <li>Fly.io</li>
+            </ul>
+            <div class="project-card__links">
+              <a class="pixel-link pixel-link--primary" href="https://lecture-lens.fly.dev" target="_blank" rel="noopener noreferrer">Live App &rarr;</a>
+              <a class="pixel-link" href="https://github.com/Weerakorn-Leartsirisorn/lecture-lens" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </div>
+          </article>
+
+          <!-- Project 2: Telegraph Miner Node -->
+          <article class="pixel-box project-card" data-tags="ai">
+            <div class="feature-card__head">
+              <div class="feature-card__badge" aria-hidden="true">
+                <svg class="pixel-svg" width="24" height="24" viewBox="0 0 16 16">
+                  <rect x="7" y="1" width="2" height="3" fill="#D97706"/>
+                  <rect x="4" y="4" width="8" height="2" fill="#166534"/>
+                  <rect x="2" y="6" width="12" height="7" fill="#0F2F1D"/>
+                  <rect x="3" y="7" width="10" height="5" fill="#FACC15"/>
+                  <rect x="5" y="9" width="2" height="2" fill="#0F2F1D"/>
+                  <rect x="9" y="9" width="2" height="2" fill="#0F2F1D"/>
+                </svg>
+              </div>
+              <span class="feature-card__tag feature-card__tag--gold">RANKED #1 &middot; 2,000+ DEVS</span>
+            </div>
+            <h3 class="project-card__title">TELEGRAPH AI MINER NODE</h3>
+            <p class="project-card__body">
+              Built and operated two verifiable FastAPI AI miners (Llama 3.1 &amp; Qwen3 14B via
+              Ollama) with intent-based routing for text generation, web search, and research
+              synthesis&mdash;complete with multi-source citations and optional EIP-191 signing.
+            </p>
+            <ul class="chip-list" aria-label="Technologies used">
+              <li>Python</li>
+              <li>FastAPI</li>
+              <li>Ollama</li>
+              <li>RAG</li>
+              <li>EIP-191</li>
+              <li>ngrok</li>
+            </ul>
+            <div class="project-card__links">
+              <a class="pixel-link pixel-link--primary" href="https://github.com/Weerakorn-Leartsirisorn/telegraph-miner-node" target="_blank" rel="noopener noreferrer">View Code &rarr;</a>
+            </div>
+          </article>
+
+          <!-- Project 3: MemoryDisk -->
+          <article class="pixel-box project-card" data-tags="fullstack creative">
+            <div class="feature-card__head">
+              <div class="feature-card__badge" aria-hidden="true">
+                <svg class="pixel-svg" width="24" height="24" viewBox="0 0 16 16">
+                  <rect x="2" y="2" width="11" height="12" fill="#166534"/>
+                  <rect x="4" y="2" width="6" height="4" fill="#FFFFFF"/>
+                  <rect x="7" y="3" width="2" height="2" fill="#0F2F1D"/>
+                  <rect x="4" y="8" width="8" height="5" fill="#FACC15"/>
+                  <rect x="5" y="10" width="6" height="1" fill="#0F2F1D"/>
+                </svg>
+              </div>
+              <span class="feature-card__tag">KIROWEEN 2026</span>
+            </div>
+            <h3 class="project-card__title">MEMORYDISK (1.44 MB)</h3>
+            <p class="project-card__body">
+              Privacy-first web app that seals photos and a written story into a single file capped
+              at a real floppy disk&rsquo;s exact 1,474,560 bytes. Uses iterative WebP re-compression
+              against the real ZIP size, a hardened reader, and fast-check property tests.
+            </p>
+            <ul class="chip-list" aria-label="Technologies used">
+              <li>React</li>
+              <li>TypeScript</li>
+              <li>WebP</li>
+              <li>ZIP</li>
+              <li>fast-check</li>
+            </ul>
+            <div class="project-card__links">
+              <a class="pixel-link pixel-link--primary" href="https://memorydisk.vercel.app" target="_blank" rel="noopener noreferrer">Live App &rarr;</a>
+              <a class="pixel-link" href="https://github.com/Weerakorn-Leartsirisorn/memorydisk" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </div>
+          </article>
+
+          <!-- Project 4: Plato Solana -->
+          <article class="pixel-box project-card" data-tags="fullstack">
+            <div class="feature-card__head">
+              <div class="feature-card__badge" aria-hidden="true">
+                <svg class="pixel-svg" width="24" height="24" viewBox="0 0 16 16">
+                  <rect x="2" y="11" width="3" height="3" fill="#166534"/>
+                  <rect x="6" y="8" width="3" height="6" fill="#22C55E"/>
+                  <rect x="10" y="4" width="4" height="10" fill="#FACC15"/>
+                  <rect x="2" y="14" width="12" height="1" fill="#0F2F1D"/>
+                </svg>
+              </div>
+              <span class="feature-card__tag">LONG TAIL HACKATHON</span>
+            </div>
+            <h3 class="project-card__title">PLATO SOLANA</h3>
+            <p class="project-card__body">
+              Real-exit liquidity tool that shows what Solana wallet tokens can actually be sold
+              for after slippage and pool depth&mdash;cutting through inflated spot-price balances
+              for on-chain traders.
+            </p>
+            <ul class="chip-list" aria-label="Technologies used">
+              <li>TypeScript</li>
+              <li>React</li>
+              <li>Solana</li>
+              <li>Vercel</li>
+            </ul>
+            <div class="project-card__links">
+              <a class="pixel-link pixel-link--primary" href="https://plato-solana.vercel.app" target="_blank" rel="noopener noreferrer">Live App &rarr;</a>
+              <a class="pixel-link" href="https://github.com/Weerakorn-Leartsirisorn/plato-solana" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </div>
+          </article>
+
+          <!-- Project 5: Centipede 3D -->
+          <article class="pixel-box project-card" data-tags="creative">
+            <div class="feature-card__head">
+              <div class="feature-card__badge" aria-hidden="true">
+                <svg class="pixel-svg" width="24" height="24" viewBox="0 0 16 16">
+                  <rect x="2" y="6" width="3" height="3" fill="#166534"/>
+                  <rect x="5" y="4" width="3" height="3" fill="#22C55E"/>
+                  <rect x="8" y="6" width="3" height="3" fill="#166534"/>
+                  <rect x="11" y="4" width="3" height="3" fill="#FACC15"/>
+                  <rect x="7" y="11" width="2" height="3" fill="#D97706"/>
+                </svg>
+              </div>
+              <span class="feature-card__tag">3D BROWSER ARCADE</span>
+            </div>
+            <h3 class="project-card__title">CENTIPEDE 3D</h3>
+            <p class="project-card__body">
+              Browser remake of Atari&rsquo;s classic Centipede on a 3D playfield with combos,
+              power-ups, neon bloom, screen shake, and procedural Web Audio synthesizer sound
+              effects.
+            </p>
+            <ul class="chip-list" aria-label="Technologies used">
+              <li>JavaScript</li>
+              <li>Three.js</li>
+              <li>Vite</li>
+              <li>Web Audio</li>
+            </ul>
+            <div class="project-card__links">
+              <a class="pixel-link pixel-link--primary" href="https://kkcentipede.netlify.app/" target="_blank" rel="noopener noreferrer">Play Now &rarr;</a>
+              <a class="pixel-link" href="https://github.com/Weerakorn-Leartsirisorn/centipede-" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </div>
+          </article>
+
+          <!-- Project 6: Lost iOS App -->
+          <article class="pixel-box project-card" data-tags="creative">
+            <div class="feature-card__head">
+              <div class="feature-card__badge" aria-hidden="true">
+                <svg class="pixel-svg" width="24" height="24" viewBox="0 0 16 16">
+                  <rect x="4" y="1" width="8" height="14" fill="#0F2F1D"/>
+                  <rect x="5" y="3" width="6" height="9" fill="#FFFFFF"/>
+                  <rect x="6" y="5" width="4" height="2" fill="#22C55E"/>
+                  <rect x="6" y="8" width="4" height="2" fill="#FACC15"/>
+                  <rect x="7" y="13" width="2" height="1" fill="#FFFFFF"/>
+                </svg>
+              </div>
+              <span class="feature-card__tag">SWIFTUI &middot; IOS</span>
+            </div>
+            <h3 class="project-card__title">LOST &mdash; LEAVE-HOME REMINDER</h3>
+            <p class="project-card__body">
+              Native SwiftUI iOS companion that helps you remember essentials before heading out:
+              dated checklists with photo attachments, scheduled alerts, and geofenced leave-home
+              notifications powered by CoreLocation.
+            </p>
+            <ul class="chip-list" aria-label="Technologies used">
+              <li>Swift</li>
+              <li>SwiftUI</li>
+              <li>CoreLocation</li>
+              <li>iOS</li>
+            </ul>
+            <div class="project-card__links">
+              <a class="pixel-link pixel-link--primary" href="https://github.com/Weerakorn-Leartsirisorn/Lost_project" target="_blank" rel="noopener noreferrer">View Code &rarr;</a>
+            </div>
+          </article>
+
+          <!-- Project 7: Student Dropout Early-Warning Model -->
+          <article class="pixel-box project-card project-card--wide" data-tags="ai">
+            <div class="feature-card__head">
+              <div class="feature-card__badge" aria-hidden="true">
+                <svg class="pixel-svg" width="24" height="24" viewBox="0 0 16 16">
+                  <rect x="2" y="2" width="12" height="12" fill="#0F2F1D"/>
+                  <rect x="3" y="3" width="10" height="10" fill="#FFFFFF"/>
+                  <rect x="4" y="10" width="2" height="2" fill="#166534"/>
+                  <rect x="7" y="7" width="2" height="5" fill="#22C55E"/>
+                  <rect x="10" y="4" width="2" height="8" fill="#D97706"/>
+                </svg>
+              </div>
+              <span class="feature-card__tag">MACHINE LEARNING &middot; 0.85 PRECISION</span>
+            </div>
+            <h3 class="project-card__title">STUDENT DROPOUT EARLY-WARNING MODEL</h3>
+            <p class="project-card__body">
+              Predicted dropout risk across 4,209 students using leakage-safe preprocessing pipelines.
+              Tuned four classifiers via stratified 5-fold GridSearchCV and selected XGBoost
+              (<strong>0.70 test macro F1</strong>, <strong>0.85 dropout precision</strong>) to flag
+              at-risk students a full term earlier.
+            </p>
+            <ul class="chip-list" aria-label="Technologies used">
+              <li>Python</li>
+              <li>XGBoost</li>
+              <li>scikit-learn</li>
+              <li>pandas</li>
+              <li>5-Fold GridSearchCV</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Experience, Education & Awards -->
+    <section id="experience" class="section section--tinted" aria-labelledby="experience-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">EXPERIENCE &amp; EDUCATION</span>
+          <h2 id="experience-heading" class="section-title">FIELD EXPERIENCE &amp; HONORS</h2>
+          <p class="section-lead">
+            Combining statistical rigor from Chulalongkorn University with hands-on production
+            engineering and competitive hackathon execution.
+          </p>
+        </div>
+
+        <div class="resume-grid">
+          <!-- Work Experience Card -->
+          <article class="pixel-box resume-card">
+            <div class="resume-card__meta">
+              <span class="resume-tag">EXPERIENCE</span>
+              <span class="resume-date">Mar 2026 &ndash; Aug 2026</span>
+            </div>
+            <h3 class="resume-card__title">INFORMATION SYSTEM ASSISTANT</h3>
+            <p class="resume-card__org">Chulalongkorn Business Administration (CBA) &middot; Bangkok</p>
+            <ul class="pixel-list">
+              <li>Designed and independently built a full-stack POS web app for Business Development&rsquo;s on-site sales booths using AngularJS, Bootstrap, PHP, MySQL, and Docker.</li>
+              <li>Delivered order and payment tracking, sales reporting, product/user management, and inventory visibility for the supply chain (SCM) team.</li>
+              <li>Enhanced internal ERP and LINE LIFF apps used by ~100 staff, standardizing web-based document generation and UI consistency.</li>
+              <li>Maintained MySQL stock sync workflows supporting operations that generated <strong>~THB 1 million in sales within two months</strong>.</li>
+            </ul>
+          </article>
+
+          <!-- Education & Awards Column -->
+          <div class="resume-stack">
+            <article class="pixel-box-sm resume-card">
+              <div class="resume-card__meta">
+                <span class="resume-tag">EDUCATION</span>
+                <span class="resume-date">Aug 2024 &ndash; Dec 2027</span>
+              </div>
+              <h3 class="resume-card__title">CHULALONGKORN UNIVERSITY</h3>
+              <p class="resume-card__org">Faculty of Commerce and Accountancy &middot; Bangkok</p>
+              <p class="resume-card__desc">
+                B.Sc. in Statistics, Major in Business Information Technology &mdash;
+                <strong>GPA 3.38 / 4.00</strong>
+              </p>
+            </article>
+
+            <article class="pixel-box-sm resume-card">
+              <div class="resume-card__meta">
+                <span class="resume-tag resume-tag--gold">3RD PLACE &middot; 18+ TEAMS</span>
+                <span class="resume-date">Feb 2026</span>
+              </div>
+              <h3 class="resume-card__title">SAS x CBS HACKATHON</h3>
+              <p class="resume-card__org">Team Leader, 3-Member Team &middot; Bangkok</p>
+              <p class="resume-card__desc">
+                Led a two-stage predictive model in SAS Viya on 1 million potential donors,
+                estimating giving probability and donation amount to maximize net funds raised.
+              </p>
+            </article>
+
+            <article class="pixel-box-sm resume-card">
+              <div class="resume-card__meta">
+                <span class="resume-tag resume-tag--gold">RANKED #1</span>
+                <span class="resume-date">Aug 2026</span>
+              </div>
+              <h3 class="resume-card__title">TELEGRAPH HACKATHON SEASON I</h3>
+              <p class="resume-card__org">Independent Developer &middot; Miner Track (2,000+ devs)</p>
+              <p class="resume-card__desc">
+                Achieved #1 leaderboard rankings multiple times across Research Synthesis, Text
+                Generation, and Web Search tracks.
+              </p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Technical Skills Inventory -->
+    <section id="skills" class="section" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">TOOLKIT INVENTORY</span>
+          <h2 id="skills-heading" class="section-title">TECHNICAL SKILLS</h2>
+          <p class="section-lead">
+            Full-stack engineering, AI pipelines, cloud CI/CD, and statistical modeling.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <div class="pixel-box-sm skill-card">
+            <h3 class="skill-card__title">PROGRAMMING</h3>
+            <ul class="chip-list">
+              <li>TypeScript</li>
+              <li>JavaScript</li>
+              <li>Python</li>
+              <li>SQL</li>
+              <li>PHP</li>
+              <li>Swift</li>
+              <li>R</li>
+              <li>SAS</li>
+              <li>HTML / CSS</li>
+            </ul>
+          </div>
+
+          <div class="pixel-box-sm skill-card">
+            <h3 class="skill-card__title">FRONT END</h3>
+            <ul class="chip-list">
+              <li>React</li>
+              <li>Vite</li>
+              <li>TanStack Query</li>
+              <li>shadcn/ui</li>
+              <li>AngularJS</li>
+              <li>Bootstrap</li>
+              <li>SwiftUI</li>
+            </ul>
+          </div>
+
+          <div class="pixel-box-sm skill-card">
+            <h3 class="skill-card__title">BACK END &amp; DATABASES</h3>
+            <ul class="chip-list">
+              <li>FastAPI</li>
+              <li>Pydantic</li>
+              <li>REST APIs</li>
+              <li>MySQL</li>
+              <li>SQLite</li>
+              <li>SQL Server</li>
+              <li>phpMyAdmin</li>
+            </ul>
+          </div>
+
+          <div class="pixel-box-sm skill-card">
+            <h3 class="skill-card__title">AI &amp; DATA</h3>
+            <ul class="chip-list">
+              <li>LLM Structured Outputs</li>
+              <li>RAG</li>
+              <li>Ollama</li>
+              <li>XGBoost</li>
+              <li>scikit-learn</li>
+              <li>pandas</li>
+              <li>Tableau</li>
+            </ul>
+          </div>
+
+          <div class="pixel-box-sm skill-card">
+            <h3 class="skill-card__title">CLOUD &amp; DEVOPS</h3>
+            <ul class="chip-list">
+              <li>Docker</li>
+              <li>GitHub Actions (CI/CD)</li>
+              <li>Fly.io</li>
+              <li>Git</li>
+              <li>OAuth 2.0</li>
+              <li>ngrok</li>
+            </ul>
+          </div>
+
+          <div class="pixel-box-sm skill-card skill-card--learning">
+            <h3 class="skill-card__title">CURRENTLY LEVELING UP</h3>
+            <ul class="chip-list">
+              <li>Rust</li>
+              <li>Go</li>
+              <li>GCP</li>
+              <li>Kubernetes</li>
+            </ul>
+            <p class="skill-card__note">Languages: Thai (Native) &middot; English (Intermediate)</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 6: Contact CTA -->
+    <section id="contact" class="section section--tinted" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="pixel-box cta-panel">
+          <span class="section-eyebrow">OPEN TO INTERNSHIPS &amp; COLLABORATION</span>
+          <h2 id="contact-heading" class="cta-panel__title">LET&rsquo;S BUILD SOMETHING TOGETHER</h2>
+          <p class="cta-panel__desc">
+            Looking for a full-stack or AI software engineering intern, hackathon teammate, or
+            someone who ships cleanly from idea to cloud deploy? Reach out anytime.
+          </p>
+
+          <div class="contact-actions">
+            <a class="pixel-btn pixel-btn--primary" href="mailto:weerakorn.kan@gmail.com">
+              Email weerakorn.kan@gmail.com
+            </a>
+            <button id="copy-email-btn" type="button" class="pixel-btn pixel-btn--gold">
+              Copy Email
+            </button>
+          </div>
+
+          <div class="contact-links">
+            <a
+              class="pixel-btn pixel-btn--secondary"
+              href="https://github.com/Weerakorn-Leartsirisorn"
+              target="_blank"
+              rel="noopener noreferrer"
+            >GitHub</a>
+            <a
+              class="pixel-btn pixel-btn--secondary"
+              href="https://www.linkedin.com/in/weerakorn-leartsirisorn-7b97aa370/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >LinkedIn</a>
+            <a
+              class="pixel-btn pixel-btn--secondary"
+              href="Weerakorn_Leartsirisorn_Resume.pdf"
+              download="Weerakorn_Leartsirisorn_Resume.pdf"
+            >Download Resume</a>
+          </div>
+
+          <p id="copy-feedback" class="seed-form__feedback" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <p class="footer-copy">WEERAKORN LEARTSIRISORN &middot; Bangkok, Thailand &middot; Built on a 16-bit daisy meadow.</p>
+      <div class="footer-links">
+        <a href="#hero">Back to Meadow</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="https://github.com/Weerakorn-Leartsirisorn" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/weerakorn-leartsirisorn-7b97aa370/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="meadow.js"></script>
+  <script>
+    (function () {
+      // Project category filter
+      const filterBtns = document.querySelectorAll('[data-filter]');
+      const cards = document.querySelectorAll('.project-card');
+
+      filterBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const filter = btn.getAttribute('data-filter');
+          filterBtns.forEach(function (b) {
+            const active = b === btn;
+            b.classList.toggle('is-active', active);
+            b.setAttribute('aria-pressed', String(active));
+          });
+
+          cards.forEach(function (card) {
+            const tags = (card.getAttribute('data-tags') || '').split(' ');
+            const match = filter === 'all' || tags.indexOf(filter) !== -1;
+            card.hidden = !match;
+          });
+        });
+      });
+
+      // Copy email interaction
+      const copyBtn = document.getElementById('copy-email-btn');
+      const feedback = document.getElementById('copy-feedback');
+      if (copyBtn && feedback) {
+        copyBtn.addEventListener('click', function () {
+          const email = 'weerakorn.kan@gmail.com';
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(email).then(function () {
+              feedback.textContent = 'Copied weerakorn.kan@gmail.com to your clipboard!';
+            }).catch(function () {
+              feedback.textContent = 'Email: weerakorn.kan@gmail.com';
+            });
+          } else {
+            feedback.textContent = 'Email: weerakorn.kan@gmail.com';
+          }
+        });
+      }
+    })();
+  </script>
+</body>
+</html>

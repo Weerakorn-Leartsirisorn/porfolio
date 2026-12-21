@@ -1,0 +1,5 @@
+# Keep internal design docs and git metadata out of the deployed bundle
+design-system/
+.git/
+.gitignore
+*.md
